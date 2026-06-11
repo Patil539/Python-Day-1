@@ -1,47 +1,35 @@
-# a=input("Enter your age: ")
-# print(a)
-# b=float(input("Enter your percentage: "))
-# print(b)
+# print('Hii')
+# print("Hello")
+# print('''Hello World''')
 
-# c = int(input("Enter first number: "))
-# d = float(input("Enter second number: "))
-# sum = c + d
-# print("Addition of two numbers: ",sum)
+# a = 20
+# b = "30"
+# c = a+20
+# d = b+"10"
+# print(c)
+# print(d)
 
-# a=0
-# b=1.22
-# c=True
-# d="ABC"
-# e=15
-# f=2.5
-# print("Type of a: ",type(a))
-# print("Type of b: ",type(b))
-# print("Type of c: ",type(c))
-# print("Type of d: ",type(d))
-# print("Type of e: ",type(e))
+# X="Janhavi"
+# print(X[:3])
+# print(X[-2])
+# print(X[0::2])
 
-# x=4+5j
-# print(x.real)
-# print(x.imag)
+# X="A,B,C,D"
+# Y="EFGH"
+# print(X+Y)
+# print("A" in X)
+# print(X.lower())
+# print(X.capitalize())
+# print(X.swapcase())
+# print(X.title())
+# print(X.strip("A"))
+# print(len(X))
+# print("A,B".split())
+# print(X.replace("A","Hii"))
 
-# x = "25"
-# y = float(x)
-# print(y)
-# print(type(y))
+# age=int(input("AGE:"))
+# print(age+5)
 
-# x = 25.9
-# y = int(x)
-# print(y)
-# print(type(y))
-
-a=input("Enter student name: ")
-b=input("Enter student age: ")
-c=float(input("Enter your percentage: "))
-d=input("Enter your address: ")
-e=input("Enter your mobile number: ")
-print("Name of student:",a)
-print("Age of student: ",b)
-print("Percentage of student: ",c)
-print("Address of student: ",d)
-print("Mobile number: ",e)
-
+year = int(input("Enter your birth year: "))
+age = 2026 - year
+print("Your Age: ",age)
